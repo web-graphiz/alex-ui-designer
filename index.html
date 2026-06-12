@@ -1,0 +1,990 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Alex Wallace - Premium Portfolio website of a professional UI/UX designer. Explore creative design concepts, brand identities, and modern web applications."
+    />
+    <title>Alex Wallace | UI/UX Designer Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/css/styles.css" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  </head>
+  <body>
+    <!-- Background SVG Ornaments -->
+    <div class="bg-ornaments">
+      <div class="ornament float-slow circle-1"></div>
+      <div class="ornament float-fast circle-2"></div>
+      <div class="ornament hexagon-1">
+        <svg width="200" height="200" viewBox="0 0 100 100" fill="none">
+          <polygon
+            points="50,3 93,28 93,78 50,103 7,78 7,28"
+            stroke="rgba(16, 185, 129, 0.04)"
+            stroke-width="1.5"
+          />
+        </svg>
+      </div>
+      <div class="ornament hexagon-2">
+        <svg width="300" height="300" viewBox="0 0 100 100" fill="none">
+          <polygon
+            points="50,3 93,28 93,78 50,103 7,78 7,28"
+            stroke="rgba(16, 185, 129, 0.06)"
+            stroke-width="1"
+          />
+        </svg>
+      </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="main-header">
+      <div class="container header-container">
+        <a href="#hello" class="logo" id="logo-link">
+          <span class="logo-accent">A.</span>Alex
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle Navigation Menu"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <nav class="nav-menu" id="nav-menu">
+          <ul class="nav-list">
+            <li><a href="#hello" class="nav-link active">Hello</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+            <li><a href="#blog" class="nav-link">Blog</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-right">
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                />
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Dribbble">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 512 512"
+                fill="currentColor"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g clip-path="url(#clip0_1279_378)">
+                  <path
+                    d="M260.62 259.241C263.724 258.178 266.853 257.194 270.006 256.29C266.754 248.782 263.44 241.571 260.063 234.656C219.758 245.893 178.116 251.615 136.274 251.666C134.515 251.666 132.791 251.651 131.084 251.632C131.034 253.082 131 254.532 131 255.999C130.958 286.749 142.295 316.427 162.827 339.317C169.578 329.674 176.914 320.454 184.794 311.708C207.905 286.214 233.416 268.563 260.62 259.241Z"
+                  />
+                  <path
+                    d="M272.858 208.275C298.385 198.79 321.16 183.122 339.146 162.675C324.044 149.231 305.909 139.646 286.294 134.741C266.679 129.835 246.167 129.756 226.514 134.509C238.261 150.423 249.189 166.924 259.257 183.949C264.006 191.974 268.54 200.082 272.858 208.275Z"
+                  />
+                  <path
+                    d="M267.535 279.424C229.865 292.331 200.36 322.603 178.562 354.124C196.128 367.976 217.086 376.866 239.254 379.869C261.422 382.872 283.99 379.879 304.608 371.2C298.919 338.731 290.054 306.9 278.141 276.164C274.581 277.141 271.044 278.221 267.535 279.424Z"
+                  />
+                  <path
+                    d="M239.176 195.829C228.28 177.408 216.326 159.633 203.376 142.594C185.737 150.795 170.252 162.994 158.148 178.222C146.044 193.45 137.655 211.288 133.645 230.323C172.972 230.517 212.149 225.449 250.133 215.256C246.448 208.4 242.776 201.914 239.176 195.829Z"
+                  />
+                  <path
+                    d="M301.4 271.371C305.2 281.406 308.684 291.503 311.853 301.661C317.763 320.611 322.571 339.887 326.253 359.393C340.267 349.87 352.199 337.597 361.324 323.32C370.449 309.043 376.577 293.06 379.335 276.342C352.4 269.585 326.34 267.926 301.4 271.371Z"
+                  />
+                  <path
+                    d="M256 0C114.615 0 0 114.615 0 256C0 397.385 114.615 512 256 512C397.385 512 512 397.385 512 256C512 114.615 397.385 0 256 0ZM256 402.667C226.992 402.667 198.635 394.065 174.516 377.949C150.397 361.833 131.598 338.927 120.497 312.127C109.396 285.327 106.492 255.837 112.151 227.387C117.81 198.936 131.779 172.803 152.291 152.291C172.803 131.779 198.936 117.81 227.387 112.151C255.837 106.492 285.327 109.396 312.127 120.497C338.927 131.598 361.833 150.397 377.949 174.516C394.065 198.635 402.667 226.992 402.667 256C402.667 294.899 387.215 332.204 359.709 359.709C332.204 387.215 294.899 402.667 256 402.667Z"
+                  />
+                  <path
+                    d="M340.07 191.887C323.24 207.169 303.734 219.214 282.531 227.416C286.299 235.247 289.868 243.135 293.24 251.082C309.944 248.387 326.909 247.692 343.776 249.013C356.311 249.996 368.751 251.943 380.986 254.836C380.771 226.956 371.2 199.955 353.807 178.164C349.403 183 344.824 187.574 340.07 191.887Z"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_1279_378">
+                    <rect width="512" height="512" fill="currentColor" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Behance">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 48 48"
+                fill="currentColor"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M0 24C0 10.7452 10.7452 0 24 0C37.2548 0 48 10.7452 48 24C48 37.2548 37.2548 48 24 48C10.7452 48 0 37.2548 0 24ZM27.5583 18.6699H34.3376V16.7276H27.5583V18.6699ZM33.74 20.3003C32.9242 19.9395 32.0076 19.7583 30.9886 19.7583C29.2742 19.7583 27.8819 20.2944 26.8057 21.3591C25.7325 22.4267 25.1951 23.9606 25.1951 25.9608C25.1951 28.0932 25.7882 29.6345 26.9818 30.5804C28.1694 31.5278 29.5436 32 31.1015 32C32.9875 32 34.455 31.4387 35.5026 30.3176C36.1739 29.6108 36.5532 28.9143 36.636 28.2313H33.5128C33.3321 28.5698 33.1214 28.8342 32.8821 29.0257C32.4471 29.3776 31.8796 29.5543 31.1858 29.5543C30.5265 29.5543 29.9651 29.4088 29.4985 29.1193C28.7278 28.6545 28.3244 27.8422 28.2732 26.6855H36.7971C36.8106 25.6891 36.7775 24.9229 36.6947 24.3942C36.5532 23.4899 36.2432 22.694 35.76 22.008C35.2302 21.2299 34.5574 20.6597 33.74 20.3003ZM22.9449 17.6631C22.1396 16.5821 20.7744 16.0282 18.8448 16H11.2V31.6065H18.3285C19.1323 31.6065 19.8758 31.5382 20.5637 31.3971C21.2516 31.2546 21.8461 30.9947 22.3504 30.6131C22.7989 30.2805 23.1722 29.8706 23.4702 29.3851C23.9413 28.6515 24.1761 27.8214 24.1761 26.8963C24.1761 25.9994 23.9699 25.2362 23.5605 24.6096C23.1466 23.9814 22.5385 23.5226 21.7317 23.2316C22.2631 22.9643 22.6649 22.6673 22.9389 22.3436C23.4281 21.7645 23.6704 20.9968 23.6704 20.0449C23.6704 19.1198 23.4281 18.3269 22.9449 17.6631Z"
+                />
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M14.3534 18.71H17.7972C18.5543 18.71 19.1775 18.7916 19.6682 18.9535C20.2341 19.1881 20.5171 19.6677 20.5171 20.3968C20.5171 21.0502 20.3019 21.5075 19.8744 21.7659C19.4439 22.0243 18.8855 22.1535 18.2006 22.1535H14.3534V18.71ZM29.1643 22.9078C29.5963 22.4683 30.2074 22.2485 30.9901 22.2485C31.7126 22.2485 32.3162 22.4549 32.8069 22.8692C33.2915 23.2865 33.5655 23.8923 33.6212 24.6942H28.3485C28.4599 23.9428 28.7324 23.3474 29.1643 22.9078ZM14.3534 24.7358H18.2488C18.9261 24.7417 19.4544 24.8308 19.8307 25.0001C20.5036 25.3045 20.8377 25.8613 20.8377 26.6751C20.8377 27.6343 20.4915 28.2817 19.7976 28.6233C19.4168 28.8059 18.881 28.898 18.1946 28.898H14.3534V24.7358Z"
+                />
+              </svg>
+            </a>
+          </div>
+          <a href="#contact" class="btn btn-outline talk-btn">Let's Talk</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section section" id="hello">
+      <!-- Slanted Green Banner Background -->
+      <div class="hero-banner-bg"></div>
+
+      <!-- Hero Ornaments -->
+      <div class="hero-decorations">
+        <!-- Left Side Shapes (on dark background) -->
+        <div class="hero-decor hs-triangle">▲</div>
+        <div class="hero-decor hs-zigzag">
+          <svg width="40" height="15" viewBox="0 0 40 15" fill="none">
+            <path
+              d="M0 10 L8 2 L16 10 L24 2 L32 10 L40 2"
+              stroke="rgba(255, 255, 255, 0.12)"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </div>
+        <div class="hero-decor hs-hexagon-left">
+          <svg width="80" height="80" viewBox="0 0 100 100" fill="none">
+            <polygon
+              points="50,5 93,30 93,80 50,105 7,80 7,30"
+              stroke="rgba(255, 255, 255, 0.08)"
+              stroke-width="2"
+            />
+          </svg>
+        </div>
+
+        <!-- Right Side Shapes (on green background) -->
+        <div class="hero-decor hs-hexagon-right-1">
+          <svg width="90" height="90" viewBox="0 0 100 100" fill="none">
+            <polygon
+              points="50,5 93,30 93,80 50,105 7,80 7,30"
+              stroke="rgba(255, 255, 255, 0.2)"
+              stroke-width="2"
+            />
+          </svg>
+        </div>
+        <div class="hero-decor hs-hexagon-right-2">
+          <svg width="140" height="140" viewBox="0 0 100 100" fill="none">
+            <polygon
+              points="50,5 93,30 93,80 50,105 7,80 7,30"
+              stroke="rgba(255, 255, 255, 0.15)"
+              stroke-width="2"
+            />
+          </svg>
+        </div>
+        <div class="hero-decor hs-dots-right">
+          <svg width="90" height="130" fill="rgba(255, 255, 255, 0.25)">
+            <defs>
+              <pattern
+                id="dot-grid-pattern"
+                x="0"
+                y="0"
+                width="18"
+                height="18"
+                patternUnits="userSpaceOnUse"
+              >
+                <circle cx="3" cy="3" r="2.5" />
+              </pattern>
+            </defs>
+            <rect width="90" height="130" fill="url(#dot-grid-pattern)" />
+          </svg>
+        </div>
+        <div class="hero-decor hs-circle-right">
+          <svg width="60" height="60" viewBox="0 0 100 100" fill="none">
+            <circle
+              cx="50"
+              cy="50"
+              r="45"
+              stroke="rgba(255, 255, 255, 0.2)"
+              stroke-width="1.5"
+            />
+          </svg>
+        </div>
+      </div>
+
+      <div class="container hero-container grid-2">
+        <div class="hero-content reveal-on-scroll">
+          <span class="subtitle">HELLO, I'M A</span>
+          <h1 class="hero-title">
+            UI & UX <span class="highlight-green">Designer.</span>
+          </h1>
+          <p class="hero-desc">
+            Hi I'm Alex Wallace, a passionate UI/UX Designer based in the
+            Philippines. Welcome to portfolio world.
+          </p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary">VIEW PORTFOLIO</a>
+          </div>
+
+          <!-- Scroll Indicator (Mockup Style) -->
+          <div class="scroll-indicator">
+            <a href="#about" class="scroll-link">
+              <span class="scroll-arrow-line"></span>
+              <span class="scroll-text">Scroll Down to Capture</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper reveal-on-scroll">
+          <div class="hero-image-container">
+            <img
+              src="src/assets/hero_designer_new.png"
+              alt="Alex Wallace UI UX Designer"
+              class="hero-image"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Curved Section Divider (Slanted Wave) -->
+      <div class="hero-wave-divider">
+        <svg
+          viewBox="0 0 1440 120"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M0 40C320 110 720 120 1080 80C1320 50 1440 15 1440 15V120H0V40Z"
+            fill="#111823"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section section" id="about">
+      <div class="container about-container grid-2">
+        <div class="about-image-wrapper reveal-on-scroll">
+          <div class="about-image-bg-glow"></div>
+          <div class="image-circular-frame">
+            <img
+              src="src/assets/about_designer.png"
+              alt="Alex Wallace Professional Profile"
+              class="about-image"
+            />
+
+            <!-- Floating Stats Badges -->
+            <div class="stat-badge sb-1">
+              <span class="stat-number">16+</span>
+              <span class="stat-label">Years of Experience</span>
+            </div>
+            <div class="stat-badge sb-2">
+              <span class="stat-number">215+</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="stat-badge sb-3">
+              <span class="stat-number">97+</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal-on-scroll">
+          <span class="subtitle">LET ME INTRODUCE MYSELF</span>
+          <h2 class="section-title">About me</h2>
+          <h3 class="about-subtitle">A story of hardwork and perseverance.</h3>
+          <p class="about-desc">
+            I believe that great design is not just how it looks, but how it
+            works and feels. Over the past decade, I've had the pleasure of
+            partnering with startups and established enterprises alike, creating
+            functional design systems and conversion-focused web layouts.
+          </p>
+          <p class="about-desc">
+            I specialize in visual strategy, low/high fidelity interactive
+            prototyping, branding, and conversion rate optimization (CRO)
+            audits. Ready to build something beautiful together?
+          </p>
+          <div class="contact-info-summary">
+            <span class="info-label">Contact Me:</span>
+            <a href="mailto:alex.wallace@gmail.com" class="info-value"
+              >alex.wallace@gmail.com</a
+            >
+          </div>
+          <div class="about-actions">
+            <a href="#contact" class="btn btn-primary">Hire Me</a>
+            <a href="#" class="btn btn-outline" id="download-cv-btn"
+              >Download CV</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section section" id="services">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <span class="subtitle">WHAT I WILL DO FOR YOU</span>
+          <h2 class="section-title">Services</h2>
+        </div>
+
+        <div class="services-grid grid-3">
+          <!-- Service Card 1 (Highlighted in Emerald) -->
+          <div class="service-card highlighted reveal-on-scroll">
+            <div class="card-accent-tag">148 Projects</div>
+            <div class="service-icon">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+                <path d="M12 7v4M10 9h4" />
+              </svg>
+            </div>
+            <h3 class="service-card-title">UI & UX Design</h3>
+            <p class="service-card-desc">
+              Create user journeys, wireframes, and interactive hi-fi
+              prototypes. Validated with deep concept testing, responsive layout
+              optimization, and interactive audits.
+            </p>
+            <ul class="service-features">
+              <li>Wireframing</li>
+              <li>Concept Testing</li>
+              <li>Style Guides</li>
+              <li>Responsive Layouts</li>
+            </ul>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="service-card reveal-on-scroll">
+            <div class="card-accent-tag text-emerald">56 Projects</div>
+            <div class="service-icon">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path
+                  d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"
+                />
+              </svg>
+            </div>
+            <h3 class="service-card-title">Graphic Design</h3>
+            <p class="service-card-desc">
+              Bring brands to life with vector illustrations, identity
+              guidelines, business collateral, and high-impact marketing assets
+              tailored for conversion.
+            </p>
+            <ul class="service-features">
+              <li>Brand Strategy</li>
+              <li>Logo Design</li>
+              <li>Illustrations</li>
+              <li>Marketing Collateral</li>
+            </ul>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="service-card reveal-on-scroll">
+            <div class="card-accent-tag text-emerald">112 Projects</div>
+            <div class="service-icon">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path
+                  d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                />
+                <path
+                  d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                />
+              </svg>
+            </div>
+            <h3 class="service-card-title">Web Design</h3>
+            <p class="service-card-desc">
+              Convert beautiful layouts into responsive web architectures. Focus
+              on smooth accessibility, SEO optimization, and micro-interactions.
+            </p>
+            <ul class="service-features">
+              <li>SaaS Dashboards</li>
+              <li>Figma to HTML</li>
+              <li>Webflow Development</li>
+              <li>Interactive Portals</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio-section section" id="portfolio">
+      <div class="container">
+        <div class="portfolio-header reveal-on-scroll">
+          <h2 class="section-title">Portfolio</h2>
+
+          <!-- Filter Tabs -->
+          <div class="portfolio-tabs" id="portfolio-tabs">
+            <button class="portfolio-tab active" data-filter="all">All</button>
+            <button class="portfolio-tab" data-filter="ui-ux">
+              UI & UX Design
+            </button>
+            <button class="portfolio-tab" data-filter="graphic">
+              Graphic Design
+            </button>
+            <button class="portfolio-tab" data-filter="branding">
+              Branding
+            </button>
+          </div>
+        </div>
+
+        <!-- Portfolio Grid -->
+        <div class="portfolio-grid grid-2" id="portfolio-grid">
+          <!-- Portfolio Card 1 (UI-UX) -->
+          <div class="portfolio-card reveal-on-scroll" data-category="ui-ux">
+            <div class="portfolio-image-wrapper">
+              <img
+                src="src/assets/portfolio_app1.png"
+                alt="Fintech Wallet Mobile App"
+                class="portfolio-image"
+              />
+              <div class="portfolio-hover-overlay">
+                <a
+                  href="#"
+                  class="portfolio-link-icon"
+                  aria-label="View Project Details"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="portfolio-meta">
+              <span class="portfolio-tag">UI & UX Design</span>
+              <h3 class="portfolio-project-title">
+                Fintech Savings & Wallet App
+              </h3>
+            </div>
+          </div>
+
+          <!-- Portfolio Card 2 (Graphic/SaaS) -->
+          <div class="portfolio-card reveal-on-scroll" data-category="graphic">
+            <div class="portfolio-image-wrapper">
+              <img
+                src="src/assets/portfolio_app2.png"
+                alt="SaaS Metrics Dashboard"
+                class="portfolio-image"
+              />
+              <div class="portfolio-hover-overlay">
+                <a
+                  href="#"
+                  class="portfolio-link-icon"
+                  aria-label="View Project Details"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="portfolio-meta">
+              <span class="portfolio-tag">Graphic Design / SaaS</span>
+              <h3 class="portfolio-project-title">
+                SaaS Cloud Metrics Dashboard
+              </h3>
+            </div>
+          </div>
+
+          <!-- Portfolio Card 3 (UI-UX) -->
+          <div class="portfolio-card reveal-on-scroll" data-category="ui-ux">
+            <div class="portfolio-image-wrapper">
+              <img
+                src="src/assets/portfolio_app3.png"
+                alt="Smart Home App"
+                class="portfolio-image"
+              />
+              <div class="portfolio-hover-overlay">
+                <a
+                  href="#"
+                  class="portfolio-link-icon"
+                  aria-label="View Project Details"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="portfolio-meta">
+              <span class="portfolio-tag">UI & UX Design</span>
+              <h3 class="portfolio-project-title">
+                IoT Smart Home Hub Control
+              </h3>
+            </div>
+          </div>
+
+          <!-- Portfolio Card 4 (Branding) -->
+          <div class="portfolio-card reveal-on-scroll" data-category="branding">
+            <div class="portfolio-image-wrapper">
+              <img
+                src="src/assets/portfolio_app4.png"
+                alt="Creative Agency Website"
+                class="portfolio-image"
+              />
+              <div class="portfolio-hover-overlay">
+                <a
+                  href="#"
+                  class="portfolio-link-icon"
+                  aria-label="View Project Details"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="portfolio-meta">
+              <span class="portfolio-tag">Branding & Identity</span>
+              <h3 class="portfolio-project-title">
+                Creative Agency Branding & Landing
+              </h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section section" id="blog">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <span class="subtitle">LATEST INSIGHTS</span>
+          <h2 class="section-title">Blog</h2>
+        </div>
+
+        <div class="blog-grid grid-3">
+          <!-- Blog Card 1 -->
+          <article class="blog-card reveal-on-scroll">
+            <div class="blog-meta-top">
+              <span class="blog-date">May 24, 2026</span>
+              <span class="blog-tag">UI/UX</span>
+            </div>
+            <h3 class="blog-card-title">
+              <a href="#">10 Rules of Grid Systems in Mobile Design</a>
+            </h3>
+            <p class="blog-card-excerpt">
+              Understanding grids can make or break a mobile app layout. Learn
+              how to maintain balance, consistency, and proper responsiveness.
+            </p>
+            <a href="#" class="blog-read-more">
+              Read Article
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </article>
+
+          <!-- Blog Card 2 -->
+          <article class="blog-card reveal-on-scroll">
+            <div class="blog-meta-top">
+              <span class="blog-date">June 02, 2026</span>
+              <span class="blog-tag">Branding</span>
+            </div>
+            <h3 class="blog-card-title">
+              <a href="#">How to Build a Design System from Scratch</a>
+            </h3>
+            <p class="blog-card-excerpt">
+              A walkthrough of design tokens, reusable components, and
+              documentation workflows for cross-functional design teams.
+            </p>
+            <a href="#" class="blog-read-more">
+              Read Article
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </article>
+
+          <!-- Blog Card 3 -->
+          <article class="blog-card reveal-on-scroll">
+            <div class="blog-meta-top">
+              <span class="blog-date">June 10, 2026</span>
+              <span class="blog-tag">Trends</span>
+            </div>
+            <h3 class="blog-card-title">
+              <a href="#">The Rise of Glassmorphic UI Aesthetics</a>
+            </h3>
+            <p class="blog-card-excerpt">
+              Why frosted glass effects are trending again, and how to implement
+              them without sacrificing web accessibility or visual readability.
+            </p>
+            <a href="#" class="blog-read-more">
+              Read Article
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section" id="contact">
+      <div class="container grid-2">
+        <div class="contact-info reveal-on-scroll">
+          <span class="subtitle">GET IN TOUCH</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="contact-lead-desc">
+            Have an exciting project idea or want to discuss a full-time design
+            collaboration? Feel free to reach out using the form or direct
+            details below. Let's create something memorable together.
+          </p>
+
+          <div class="contact-details-list">
+            <div class="detail-item">
+              <div class="detail-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                  />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div class="detail-texts">
+                <span class="detail-label">Email Me</span>
+                <a href="mailto:alex.wallace@gmail.com" class="detail-link"
+                  >alex.wallace@gmail.com</a
+                >
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <div class="detail-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  />
+                </svg>
+              </div>
+              <div class="detail-texts">
+                <span class="detail-label">Call Me</span>
+                <a href="tel:+14155552671" class="detail-link"
+                  >+1 (415) 555-2671</a
+                >
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <div class="detail-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div class="detail-texts">
+                <span class="detail-label">Location</span>
+                <span class="detail-value">San Francisco, California, USA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrapper reveal-on-scroll">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group-row grid-2">
+              <div class="form-group">
+                <label for="form-name">Your Name</label>
+                <input
+                  type="text"
+                  id="form-name"
+                  placeholder="John Doe"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="form-email">Your Email</label>
+                <input
+                  type="email"
+                  id="form-email"
+                  placeholder="john@example.com"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="form-subject">Subject</label>
+              <input
+                type="text"
+                id="form-subject"
+                placeholder="Project collaboration idea"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="form-message">Message</label>
+              <textarea
+                id="form-message"
+                rows="5"
+                placeholder="Tell me more about your requirements..."
+                required
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              class="btn btn-primary form-submit-btn"
+              id="form-submit-btn"
+            >
+              <span>Send Message</span>
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                class="submit-icon"
+              >
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+          </form>
+
+          <!-- Success Popup -->
+          <div class="form-success-overlay" id="form-success-overlay">
+            <div class="success-card">
+              <div class="success-icon-wrapper">
+                <svg
+                  width="40"
+                  height="40"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                >
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <h3>Message Sent!</h3>
+              <p>
+                Thank you for reaching out. I'll get back to you within 24
+                hours.
+              </p>
+              <button
+                type="button"
+                class="btn btn-primary"
+                id="success-close-btn"
+              >
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+      <div class="container footer-container">
+        <div class="footer-left">
+          <a href="#hello" class="logo">
+            <span class="logo-accent">A.</span>Alex
+          </a>
+          <p class="footer-credits">
+            &copy; 2026 Alex Wallace. All Rights Reserved. Built with passion
+            &amp; vanilla code.
+          </p>
+        </div>
+        <div class="footer-right">
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                />
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Dribbble">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 512 512"
+                fill="currentColor"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g clip-path="url(#clip0_1279_378)">
+                  <path
+                    d="M260.62 259.241C263.724 258.178 266.853 257.194 270.006 256.29C266.754 248.782 263.44 241.571 260.063 234.656C219.758 245.893 178.116 251.615 136.274 251.666C134.515 251.666 132.791 251.651 131.084 251.632C131.034 253.082 131 254.532 131 255.999C130.958 286.749 142.295 316.427 162.827 339.317C169.578 329.674 176.914 320.454 184.794 311.708C207.905 286.214 233.416 268.563 260.62 259.241Z"
+                  />
+                  <path
+                    d="M272.858 208.275C298.385 198.79 321.16 183.122 339.146 162.675C324.044 149.231 305.909 139.646 286.294 134.741C266.679 129.835 246.167 129.756 226.514 134.509C238.261 150.423 249.189 166.924 259.257 183.949C264.006 191.974 268.54 200.082 272.858 208.275Z"
+                  />
+                  <path
+                    d="M267.535 279.424C229.865 292.331 200.36 322.603 178.562 354.124C196.128 367.976 217.086 376.866 239.254 379.869C261.422 382.872 283.99 379.879 304.608 371.2C298.919 338.731 290.054 306.9 278.141 276.164C274.581 277.141 271.044 278.221 267.535 279.424Z"
+                  />
+                  <path
+                    d="M239.176 195.829C228.28 177.408 216.326 159.633 203.376 142.594C185.737 150.795 170.252 162.994 158.148 178.222C146.044 193.45 137.655 211.288 133.645 230.323C172.972 230.517 212.149 225.449 250.133 215.256C246.448 208.4 242.776 201.914 239.176 195.829Z"
+                  />
+                  <path
+                    d="M301.4 271.371C305.2 281.406 308.684 291.503 311.853 301.661C317.763 320.611 322.571 339.887 326.253 359.393C340.267 349.87 352.199 337.597 361.324 323.32C370.449 309.043 376.577 293.06 379.335 276.342C352.4 269.585 326.34 267.926 301.4 271.371Z"
+                  />
+                  <path
+                    d="M256 0C114.615 0 0 114.615 0 256C0 397.385 114.615 512 256 512C397.385 512 512 397.385 512 256C512 114.615 397.385 0 256 0ZM256 402.667C226.992 402.667 198.635 394.065 174.516 377.949C150.397 361.833 131.598 338.927 120.497 312.127C109.396 285.327 106.492 255.837 112.151 227.387C117.81 198.936 131.779 172.803 152.291 152.291C172.803 131.779 198.936 117.81 227.387 112.151C255.837 106.492 285.327 109.396 312.127 120.497C338.927 131.598 361.833 150.397 377.949 174.516C394.065 198.635 402.667 226.992 402.667 256C402.667 294.899 387.215 332.204 359.709 359.709C332.204 387.215 294.899 402.667 256 402.667Z"
+                  />
+                  <path
+                    d="M340.07 191.887C323.24 207.169 303.734 219.214 282.531 227.416C286.299 235.247 289.868 243.135 293.24 251.082C309.944 248.387 326.909 247.692 343.776 249.013C356.311 249.996 368.751 251.943 380.986 254.836C380.771 226.956 371.2 199.955 353.807 178.164C349.403 183 344.824 187.574 340.07 191.887Z"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_1279_378">
+                    <rect width="512" height="512" fill="currentColor" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Behance">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 48 48"
+                fill="currentColor"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M0 24C0 10.7452 10.7452 0 24 0C37.2548 0 48 10.7452 48 24C48 37.2548 37.2548 48 24 48C10.7452 48 0 37.2548 0 24ZM27.5583 18.6699H34.3376V16.7276H27.5583V18.6699ZM33.74 20.3003C32.9242 19.9395 32.0076 19.7583 30.9886 19.7583C29.2742 19.7583 27.8819 20.2944 26.8057 21.3591C25.7325 22.4267 25.1951 23.9606 25.1951 25.9608C25.1951 28.0932 25.7882 29.6345 26.9818 30.5804C28.1694 31.5278 29.5436 32 31.1015 32C32.9875 32 34.455 31.4387 35.5026 30.3176C36.1739 29.6108 36.5532 28.9143 36.636 28.2313H33.5128C33.3321 28.5698 33.1214 28.8342 32.8821 29.0257C32.4471 29.3776 31.8796 29.5543 31.1858 29.5543C30.5265 29.5543 29.9651 29.4088 29.4985 29.1193C28.7278 28.6545 28.3244 27.8422 28.2732 26.6855H36.7971C36.8106 25.6891 36.7775 24.9229 36.6947 24.3942C36.5532 23.4899 36.2432 22.694 35.76 22.008C35.2302 21.2299 34.5574 20.6597 33.74 20.3003ZM22.9449 17.6631C22.1396 16.5821 20.7744 16.0282 18.8448 16H11.2V31.6065H18.3285C19.1323 31.6065 19.8758 31.5382 20.5637 31.3971C21.2516 31.2546 21.8461 30.9947 22.3504 30.6131C22.7989 30.2805 23.1722 29.8706 23.4702 29.3851C23.9413 28.6515 24.1761 27.8214 24.1761 26.8963C24.1761 25.9994 23.9699 25.2362 23.5605 24.6096C23.1466 23.9814 22.5385 23.5226 21.7317 23.2316C22.2631 22.9643 22.6649 22.6673 22.9389 22.3436C23.4281 21.7645 23.6704 20.9968 23.6704 20.0449C23.6704 19.1198 23.4281 18.3269 22.9449 17.6631Z"
+                />
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M14.3534 18.71H17.7972C18.5543 18.71 19.1775 18.7916 19.6682 18.9535C20.2341 19.1881 20.5171 19.6677 20.5171 20.3968C20.5171 21.0502 20.3019 21.5075 19.8744 21.7659C19.4439 22.0243 18.8855 22.1535 18.2006 22.1535H14.3534V18.71ZM29.1643 22.9078C29.5963 22.4683 30.2074 22.2485 30.9901 22.2485C31.7126 22.2485 32.3162 22.4549 32.8069 22.8692C33.2915 23.2865 33.5655 23.8923 33.6212 24.6942H28.3485C28.4599 23.9428 28.7324 23.3474 29.1643 22.9078ZM14.3534 24.7358H18.2488C18.9261 24.7417 19.4544 24.8308 19.8307 25.0001C20.5036 25.3045 20.8377 25.8613 20.8377 26.6751C20.8377 27.6343 20.4915 28.2817 19.7976 28.6233C19.4168 28.8059 18.881 28.898 18.1946 28.898H14.3534V24.7358Z"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="src/js/modules/navigation.js"></script>
+    <script src="src/js/modules/scroll.js"></script>
+    <script src="src/js/modules/portfolio.js"></script>
+    <script src="src/js/modules/contact.js"></script>
+    <script src="src/js/main.js"></script>
+  </body>
+</html>
